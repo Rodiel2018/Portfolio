@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rodiel U. Cayetano | Portfolio</title>
+  <style>
+    /* ---------- GENERAL STYLES ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #1f1f1f, #3a3a3a);
+      color: white;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* ---------- HEADER ---------- */
+    header {
+      background: linear-gradient(to right, #0077b6, #00b4d8);
+      padding: 1.5rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav a:hover {
+      color: #ffb703;
+    }
+
+    /* ---------- HERO SECTION ---------- */
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(to bottom right, #023e8a, #0077b6);
+    }
+
+    .hero img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 4px solid #ffb703;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #dce3f0;
+    }
+
+    .hero button {
+      margin-top: 2rem;
+      padding: 10px 25px;
+      background-color: #ffb703;
+      color: #000;
+      border: none;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .hero button:hover {
+      background-color: #fca311;
+    }
+
+    /* ---------- ABOUT SECTION ---------- */
+    #about {
+      padding: 80px 10%;
+      text-align: center;
+    }
+
+    #about h2 {
+      font-size: 2rem;
+      color: #00b4d8;
+      margin-bottom: 20px;
+    }
+
+    #about p {
+      max-width: 800px;
+      margin: 0 auto;
+      color: #ccc;
+      font-size: 1.1rem;
+    }
+
+    /* ---------- PORTFOLIO SECTION ---------- */
+    #portfolio {
+      background-color: #2b2b2b;
+      padding: 80px 10%;
+      text-align: center;
+    }
+
+    #portfolio h2 {
+      color: #00b4d8;
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .project {
+      background-color: #1f1f1f;
+      border-radius: 15px;
+      padding: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .project:hover {
+      transform: scale(1.05);
+    }
+
+    .project img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .project h3 {
+      color: #ffb703;
+    }
+
+    /* ---------- CONTACT SECTION ---------- */
+    #contact {
+      padding: 80px 10%;
+      text-align: center;
+      background: linear-gradient(to right, #0077b6, #0096c7);
+    }
+
+    #contact h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    #contact .contact-info {
+      font-size: 1.1rem;
+      margin-top: 10px;
+    }
+
+    #contact a {
+      color: #ffb703;
+      font-weight: bold;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background-color: #111;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Rodiel U. Cayetano</h1>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <img src="bg_removed.png" alt="Rodiel U. Cayetano">
+    <h2>Rodiel Unabia Cayetano</h2>
+    <p>Curriculum and Instruction Staff | IT | Graphic Designer</p>
+    <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact Me</button>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a graduate of the Bachelor of Science in Industrial Technology, major in Computer Technology, from Negros Oriental State University (Class of 2024). 
+      Currently, I serve as Staff in the Office of Curriculum and Instruction at NORSU. My experience includes computer literacy, Microsoft Office, 
+      graphic design, computer hardware maintenance, and media editing. My passion is to help and enhance the productivity of the workplace through technology and creativity.
+    </p>
+  </section>
+
+  <section id="portfolio">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <img src="https://via.placeholder.com/300x200" alt="Project 1" />
+        <h3>Project Title 1</h3>
+        <p>Brief description of your project goes here.</p>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/300x200" alt="Project 2" />
+        <h3>Project Title 2</h3>
+        <p>Brief description of your project goes here.</p>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/300x200" alt="Project 3" />
+        <h3>Project Title 3</h3>
+        <p>Brief description of your project goes here.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-info">
+      <p>📧 Email: <a href="mailto:rodielcayetano9@gmail.com">rodielcayetano9@gmail.com</a></p>
+      <p>📘 Facebook: <a href="https://www.facebook.com/Rodiel U. Cayetano" target="_blank">Rodiel U. Cayetano</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Rodiel U. Cayetano. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
